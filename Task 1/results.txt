@@ -1,0 +1,11 @@
+Depth | Train accuracy | Validation accuracy
+1 | 0.9267 | 0.9386
+3 | 0.9736 | 0.9561
+5 | 0.9941 | 0.9649
+10 | 1.0000 | 0.9649
+None | 1.0000 | 0.9649
+
+Why a separate test set is needed:
+1. A separate test set gives an unbiased estimate of performance after model and hyperparameter selection.
+2. Validation accuracy may overestimate generalization because it influences which depth and settings are chosen.
+3. Keeping test data untouched until final evaluation reduces optimistic bias and provides a realistic measure for unseen data.
